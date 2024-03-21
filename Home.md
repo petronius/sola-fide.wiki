@@ -1,12 +1,16 @@
 # New and modified religions
 
 # Christian group
-* [Waldensian](Waldensian religion)
-* [Lollard]
+* [Waldensian](Waldensian-religion)
+* [Lollard](Lollard-religion)
 
 # Jewish group
-* [Karaite]
-* [Samaritain]
+* [Karaite](Karaite-religion)
+* [Samaritain](Samaritain-religion)
 
 # Pagan group
-* [Baltic Pagan]
+* [Baltic Pagan](Baltic-Pagan-religion)
+
+# New mechanics
+
+* [Religious minorities](Religious-minorities)
