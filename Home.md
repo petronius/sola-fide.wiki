@@ -1,7 +1,7 @@
 # New and modified religions
 
 # Christian group
-* (Waldensian religion)
+* [Waldensian](Waldensian religion)
 * [Lollard]
 
 # Jewish group
