@@ -1,1 +1,12 @@
-Welcome to the sola-fide wiki!
+# New and modified religions
+
+# Christian group
+* [Waldensian]
+* [Lollard]
+
+# Jewish group
+* [Karaite]
+* [Samaritain]
+
+# Pagan group
+* [Baltic Pagan]
