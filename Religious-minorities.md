@@ -17,3 +17,9 @@ When the conversion of a province that has an entrenched religion is complete (e
 All Religious minorty communities currently have the same effect (slight increase in local unreset and slight decrease in religious unity contribution of that province).
 
 If a province is converted to a religion that has a minority presence in that province, then the minority community modifier will be removed.
+
+## Effect on rebels
+
+The Religious Minority province modifier increases the chance that if rebels spawn in a provice, they will be religious rebels of that religion (similar to a missionary converting a province, however they do not need to be the majority religion, and the multiplier is not as great).
+
+Religious rebels will also priorities provinces in which they have a minority community present.
