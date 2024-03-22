@@ -4,9 +4,15 @@ At the start of the game in 1444, the following minorities are present in Europe
 * Lollard (various English provinces)
 * Jewish (European and Levantine provinces) [TODO]
 * Baltic Pagan (in the provinces around Zemaitija, which is majority Baltic Pagan)
-* Hussite (Bohemian provinces) [TODO]
+* Hussite (Some Catholic Bohemian provinces) [TODO]
+* Sunni (Some Iberian provinces around Granada)
 
-In the future, it will be possible to remove religious minorities via deportation or persecution decisions, at a cost to development in those provinces.
+In addition, there are minority communities for the following religions spread out in other parts of the world (largely western Asia):
+* Jewish
+* Samaritan
+* Karaite
+
+In the future, it will be possible to remove religious minorities via interactions, at a cost to development in those provinces and possible maluses with other countries.
 
 # Entrenchment and Religious minority province modifiers
 
